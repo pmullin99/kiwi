@@ -132,7 +132,7 @@ fi
 #--------------------------------------
 systemctl enable sshd
 systemctl enable xrdp
-# systemctl enable venv-salt-minion
+systemctl enable venv-salt-minion
 systemctl enable cups
 systemctl enable YaST2-Firstboot
 
