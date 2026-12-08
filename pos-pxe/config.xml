@@ -84,6 +84,7 @@
         <package name="kexec-tools"/>
         <package name="dmidecode"/>
         <package name="open-vm-tools"/>
+        <package name="rsyslog"/>
 
         <!-- uncomment here to enable wireless boot
         <package name="dracut-wireless"/>
@@ -119,8 +120,7 @@
         <package name="pulseaudio"/>
         <package name="MozillaFirefox"/>
         <package name="nautilus"/>
-        <package name="xrdp"/>
-
+        
         <!-- Themes and branding -->
         <package name="gnome-menus-branding-SLE"/>
         <package name="gtk2-metatheme-adwaita"/>
