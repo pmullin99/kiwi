@@ -117,7 +117,7 @@ fi
 #--------------------------------------
 systemctl enable sshd
 systemctl enable xrdp
-#systemctl enable venv-salt-minion
+systemctl enable venv-salt-minion
 
 #=====================================
 # Enable chrony if installed
@@ -127,6 +127,7 @@ if [ -f /etc/chrony.conf ]; then
 fi
 
 chmod +x /usr/share/firstboot/scripts/firstboot.sh
+chmod 0644 /usr/share/YaST2/clients/firstboot_scripts.rb
 
 # only for debugging
 #systemctl enable debug-shell.service

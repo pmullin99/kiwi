@@ -176,7 +176,12 @@
                     <enable_back>no</enable_back>
                     <enable_next>yes</enable_next>
                 </module -->
-
+            <module>
+            <label>Finish Setup</label>
+            <enabled config:type="boolean">true</enabled>
+            <name>firstboot_scripts</name>
+            </module>
+            
             </modules>
         </workflow>
     </workflows>
