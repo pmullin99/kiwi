@@ -1,7 +1,5 @@
 #!/bin/bash
 
-touch /tmp/first_boot_started
-
 ## Reset machine ID
 rm /etc/machine-id
 rm /var/lib/dbus/machine-id
