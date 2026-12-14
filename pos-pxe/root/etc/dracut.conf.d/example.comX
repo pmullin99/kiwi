@@ -1,9 +1,0 @@
-$TTL 2D
-@		IN SOA		rmt.	root.rmt. (
-				2024081200	; serial
-				3H		; refresh
-				1H		; retry
-				1W		; expiry
-				1D )		; minimum
-
-example.com.	IN NS		rmt.
